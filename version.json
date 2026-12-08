@@ -1,1 +1,1 @@
-{"versionCode": 141, "versionName": "1.2.2", "url": "https://gofile.io/d/newjnEMm", "note": "New: online head-to-head race against real players, with the bot stepping in if no opponent is found or the opponent drops out. Test build, not Android launch-tested."}
+{"versionCode": 142, "versionName": "1.2.2.1", "url": "https://gofile.io/d/9E2UQwHX", "note": "New: more reliable online races (a stuck matchmaking queue now retries or switches to the bot) and lighter analytics. Test build, not Android launch-tested."}
