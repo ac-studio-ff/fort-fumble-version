@@ -1,1 +1,1 @@
-{"versionCode": 142, "versionName": "1.2.2.1", "url": "https://gofile.io/d/9E2UQwHX", "note": "New: more reliable online races (a stuck matchmaking queue now retries or switches to the bot) and lighter analytics. Test build, not Android launch-tested."}
+{"versionCode": 143, "versionName": "1.2.2.2", "url": "https://gofile.io/d/d240gUms", "note": "New: a countdown on the opponent search screen, and two players looking for a race now find each other first before the bot steps in. Test build, not Android launch-tested."}
