@@ -1,1 +1,1 @@
-{"versionCode": 146, "versionName": "1.3.0", "url": "https://gofile.io/d/1rz9kfWa", "note": "New: more detailed anonymous usage stats, and the advertising ID is no longer collected. Test build, not Android launch-tested."}
+{"versionCode": 147, "versionName": "1.3.0.1", "url": "https://gofile.io/d/qNKf6uuX", "note": "New: cleaner usage stats (fewer duplicate events, energy use now tracked). No advertising ID. Test build, not Android launch-tested."}
